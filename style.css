@@ -1,0 +1,194 @@
+/* Palette : Rose Poudré, Blanc et Gris Anthracite */
+:root {
+    --rose-clair: #fff5f7;
+    --rose-moyen: #f8bbd0;
+    --rose-fonce: #ad1457;
+    --gris-chic: #444444;
+    --blanc: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fce4ec;
+    margin: 0;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 850px;
+    background-color: var(--blanc);
+    display: flex;
+    border-radius: 30px; /* Bords très arrondis pour la douceur */
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+}
+
+/* --- Section Gauche (Sidebar) --- */
+.sidebar {
+    width: 32%;
+    padding: 40px 25px;
+    background-color: var(--blanc);
+    border-right: 1px solid #fce4ec;
+}
+
+.profile-container {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-img {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 50%; /* Image parfaitement circulaire */
+    border: 3px solid var(--rose-moyen);
+    padding: 5px; /* Petit espace blanc entre le bord et l'image */
+    box-shadow: 0 10px 20px rgba(248, 187, 208, 0.4);
+}
+
+.sidebar h3 {
+    font-size: 0.95rem;
+    color: var(--rose-fonce);
+    letter-spacing: 2px;
+    margin-top: 35px;
+    border-bottom: 1px solid var(--rose-moyen);
+    padding-bottom: 5px;
+}
+
+.contact-item {
+    font-size: 0.8rem;
+    margin: 15px 0;
+    color: var(--gris-chic);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-item i {
+    color: var(--rose-fonce);
+}
+
+.social-media {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.social-media a {
+    color: var(--rose-fonce);
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.social-media a:hover {
+    transform: scale(1.2);
+    color: var(--rose-moyen);
+}
+
+/* --- Section Droite (Main) --- */
+.main-content {
+    width: 68%;
+    background-color: var(--rose-clair);
+    padding: 50px;
+}
+
+.header-name h1 {
+    font-size: 2.8rem;
+    margin: 0;
+    color: var(--gris-chic);
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+.job-title-header {
+    color: var(--rose-fonce);
+    font-size: 1.3rem;
+    margin: 5px 0;
+    font-weight: 400;
+}
+
+.title-underline {
+    font-size: 1.1rem;
+    color: var(--rose-fonce);
+    margin-top: 40px;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+/* Une ligne discrète sous les titres */
+.title-underline::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 2px;
+    background-color: var(--rose-fonce);
+}
+
+.timeline {
+    border-left: 1px solid var(--rose-moyen);
+    margin-left: 10px;
+    padding-left: 20px;
+}
+
+.item {
+    margin-bottom: 30px;
+    position: relative;
+}
+
+/* Petits cercles roses discrets pour la timeline */
+.item::before {
+    content: "";
+    position: absolute;
+    left: -25.5px;
+    top: 6px;
+    width: 9px;
+    height: 9px;
+    background-color: var(--rose-moyen);
+    border-radius: 50%;
+}
+
+.date {
+    font-weight: bold;
+    font-size: 0.85rem;
+    color: var(--rose-fonce);
+}
+
+.content h4 {
+    margin: 5px 0;
+    color: #333;
+    font-size: 1.05rem;
+}
+
+.location {
+    font-style: italic;
+    font-size: 0.85rem;
+    color: #777;
+}
+
+/* Liste des compétences et langues */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    color: var(--gris-chic);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Petit symbole discret avant chaque ligne */
+li::before {
+    content: "♡"; /* Un petit coeur vide très discret */
+    color: var(--rose-moyen);
+    font-size: 0.8rem;
+}
